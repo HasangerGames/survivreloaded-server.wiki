@@ -30,7 +30,7 @@ Reload the page (<kbd>Ctrl</kbd>+<kbd>R</kbd>).
 
 ## Step 5
 
-Find the entry that says "profile" or "/api/user/profile". You can use the search box at the top to find it.
+Find the entry that says "`profile`" or "`/api/user/profile`". You can use the search box at the top to find it.
 ![5](https://user-images.githubusercontent.com/47606652/223708591-363db6d3-81b6-4b7d-ad42-b12db7771007.png)
 
 
